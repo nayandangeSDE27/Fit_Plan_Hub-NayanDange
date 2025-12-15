@@ -1,3 +1,5 @@
+import { useEffect, useState } from 'react';
+import { CheckCircle, TrendingUp, Activity } from 'lucide-react';
 const UserFeed = ({ user, setView, onSelectPlan, onSelectTrainer }) => {
   const [plans, setPlans] = useState([]);
   const [loading, setLoading] = useState(true);

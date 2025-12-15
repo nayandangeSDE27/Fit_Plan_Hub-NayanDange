@@ -92,7 +92,6 @@ export default function App() {
   const [plans, setPlans] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Auth & Data Init
   useEffect(() => {
     const initAuth = async () => {
       const token = localStorage.getItem('token');
@@ -193,18 +192,18 @@ export default function App() {
             />
           )}
 
-          {/* Fallbacks */}
+
           {(currentView === 'dashboard' && user?.role !== 'trainer') && <LandingPage setView={setCurrentView} onPlanClick={handlePlanClick} plans={plans} />}
           {(currentView === 'feed' && user?.role !== 'user') && <LandingPage setView={setCurrentView} onPlanClick={handlePlanClick} plans={plans} />}
         </main>
         
         <footer className="bg-black py-12 border-t border-[#44382e] text-center text-gray-500 text-sm">
-          <div className="container mx-auto px-4">
+          <div className="w-full max-w-[1600px] mx-auto px-6">
              <div className="flex justify-center items-center gap-2 mb-4">
                <Dumbbell className="text-[#f5a623]" />
                <span className="text-xl font-black text-white italic">FIT<span className="text-[#f5a623]">ZONE</span></span>
              </div>
-             <p className="mb-4">&copy; 2025 FitZone Premium Fitness. All rights reserved.</p>
+             <p className="mb-4">&copy; 2025 FitPlanHub Premium Fitness. All rights reserved.</p>
              <div className="flex justify-center gap-6 text-[#f5a623]">
                <span className="cursor-pointer hover:text-white">Privacy</span>
                <span className="cursor-pointer hover:text-white">Terms</span>

@@ -10,4 +10,4 @@ const Badge = ({ children, color = "orange" }) => {
     </span>
   );
 };
-export default Badge;
+export default Badge;   

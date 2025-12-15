@@ -1,3 +1,4 @@
+import { THEME } from '../utils/theme';
 const Input = ({ label, type, value, onChange, placeholder, required = false, as = "input" }) => (
   <div className="mb-5">
     <label className="block text-xs font-bold text-[#f5a623] uppercase tracking-wider mb-2">{label}</label>

@@ -52,7 +52,7 @@ const LandingPage = ({ setView, onPlanClick, plans }) => {
 
       {/* Features Section */}
       <section className="py-20 bg-[#1f1c18]">
-        <div className="container mx-auto px-4">
+        <div className="w-full max-w-[1600px] mx-auto px-6">
           <SectionHeader title="Why Choose FitZone" subtitle="Experience the difference of premium fitness coaching" />
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -75,7 +75,7 @@ const LandingPage = ({ setView, onPlanClick, plans }) => {
 
       {/* Plans Preview */}
       <section id="plans-preview" className="py-20 bg-[#2b241c]">
-        <div className="container mx-auto px-4">
+        <div className="w-full max-w-[1600px] mx-auto px-6">
           <SectionHeader title="Featured Programs" subtitle="Choose your path to greatness" />
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

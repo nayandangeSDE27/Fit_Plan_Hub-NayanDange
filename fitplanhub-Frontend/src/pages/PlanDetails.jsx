@@ -1,3 +1,11 @@
+import { useEffect, useState } from 'react';
+import { CheckCircle, Calendar, Lock, Shield } from 'lucide-react';
+import apiService from '../services/api';
+import Button from '../components/Button';
+import Card from '../components/Card';
+import LoadingSpinner from '../components/LoadingSpinner';
+import Badge  from '../components/Badge';
+// import { Badge } from '../components/Badge';
 const PlanDetails = ({ planId, user, onSubscribeSuccess, setView }) => {
   const [plan, setPlan] = useState(null);
   const [subscribing, setSubscribing] = useState(false);

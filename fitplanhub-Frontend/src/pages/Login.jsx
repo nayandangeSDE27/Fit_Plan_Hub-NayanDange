@@ -1,3 +1,8 @@
+import { useState } from 'react';
+import { useAuth } from '../context/AuthContext';
+import Card from '../components/Card';
+import Input from '../components/Input';
+import Button from '../components/Button';
 const Login = ({ setView }) => {
   const { login } = useAuth();
   const [formData, setFormData] = useState({ email: '', password: '' });
@@ -18,9 +23,9 @@ const Login = ({ setView }) => {
   };
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-center px-4 bg-[url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat relative">
+    <div className="min-h-screen flex items-center justify-center px-4 bg-[url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat relative">
       <div className="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
-      <div className="max-w-md w-full relative z-10">
+      <div className="max-w-lg w-full relative z-10">
         <Card className="p-8 border-[#f5a623]/30">
           <div className="text-center mb-8">
             <h2 className="text-3xl font-black text-white italic uppercase">Member Access</h2>

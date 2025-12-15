@@ -15,10 +15,11 @@ const userSchema = mongoose.Schema({
         required: true
     },
     role: {
-        type: String,
-        enum: ['USER', 'TRAINER'], // Can only be one of these two
-        default: 'USER'
-    },
+  type: String,
+  enum: ["user", "trainer"],
+  required: true
+},
+
     // Array of Trainer IDs that this user follows
     followedTrainers: [{
         type: mongoose.Schema.Types.ObjectId,
